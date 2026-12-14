@@ -44,7 +44,7 @@ Also: **[OrchestrAI](https://github.com/kartikpalan1022-reaper/OrchestrAI)** (mu
 <img src="https://skillicons.dev/icons?i=react,nodejs,express,nextjs,mongodb,postgres,redis&theme=dark" alt="Web" />
 
 **AI and data**<br/>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,huggingface&theme=dark" alt="AI" />
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="AI" />
 
 **Tools**<br/>
 <img src="https://skillicons.dev/icons?i=git,github,docker,vercel,linux,vscode&theme=dark" alt="Tools" />
