@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="1254" height="1254" alt="PassportImg" src="https://github.com/user-attachments/assets/c79bda41-3961-4b63-ab7c-c55291e1aab0" />
+<img width="150" height="150" alt="PassportImg" src="https://github.com/user-attachments/assets/c79bda41-3961-4b63-ab7c-c55291e1aab0" />
 
 <h1>Kartik Palan</h1>
 
