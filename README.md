@@ -58,7 +58,7 @@ Also: **[OrchestrAI](https://github.com/kartikpalan1022-reaper/OrchestrAI)** (mu
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=kartikpalan1022-reaper&show_icons=true&hide_border=true&theme=tokyonight&count_private=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kartikpalan1022-reaper&layout=compact&hide_border=true&theme=tokyonight&langs_count=6" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kartikpalan1022-reaper&layout=compact&hide_border=true&theme=tokyonight&langs_count=6&card_width=420" alt="Top languages" />
 
 <br/>
 
